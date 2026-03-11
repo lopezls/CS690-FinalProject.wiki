@@ -10,17 +10,28 @@
 
 ## 📖 **Use Cases**
 
-* UC-1: Add a book 
+* **UC-1:** Add a book 
     * A user can add a purchased book to the collection, this will include title, author, and genre.
-    * **FR-1:**
-* UC-2: View Collection
+    * **FR-1:** A user shall be able to enter a book into their collection using title and author.
+    * **FR-2:** A user shall be able to tag a book into their collection with the corresponding genre.
+
+* **UC-2:** View Collection
     * A user call view a complete list of books in the collection which can be sorted or filtered based off of: genre or alphabetical order.
-* UC-3: Tag Collection
+    * **FR-3:** A user shall be able to pull a list of books from their collection based off genre.
+    * **FR-4:** A user shall be able to pull a list of books from their collection in alphabetical order
+
+* **UC-3:** Tag Collection
     * A user will be able to tag individual books in their collection based off of: favorites, re-read, regrets, and TBR.
-* UC-4: Search Collection
+    * **FR-5:** A user shall be able to tag books in their collection with the following tags: favorites, re-read, regrets, and TBR
+    * **FR-6:** A user shall be able to view books based on their tags
+* **UC-4:** Search Collection
     * A user will be able to search their collection based on titles or author.
-* UC-5: Edit Collection
+    * **FR-7:** A user shall be able to search their collection by using the title or author.
+    * **FR-8:** A user will be notified if the title or author are not found in their collection.
+* **UC-5:** Edit Collection
     * A user will be able to edit the details, tags, or remove a book from their collection.
+    * **FR-9:** A user shall be able to edit the tags and details of book already in their collection.
+    * **FR-10:** A user will be able to delete a book completely from their collection.
 
 
 
