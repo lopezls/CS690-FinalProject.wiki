@@ -33,6 +33,13 @@
     * **FR-9:** A user shall be able to edit the tags and details of book already in their collection.
     * **FR-10:** A user will be able to delete a book completely from their collection.
 
+## 🍃 **Non-functional requirements (NFR)**
+* **Usability:** The software will be easy for a user to navigate and the user should be able to input a new book and assign the appropriate tags in less than 1 minute.
+
+## 📖 **Constraints**
+* The UI will be console-based.
+
+* You have to use dotnet latest version (10 currently)
 
 
 
