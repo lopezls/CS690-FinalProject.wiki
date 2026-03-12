@@ -47,6 +47,8 @@ Click [here](./Scenario) to be directed to the full scenario.
 * Click [here](./Prototype) to be directed to prototype diagram, done using Excalidraw.
 
 ## 📖 **Prioritization**
-* **High-Priority:**
+* **High-Priority:** [FR-1:](https://github.com/lopezls/CS690-FinalProject/issues/1) & [FR-7:](https://github.com/lopezls/CS690-FinalProject/issues/7) are essential to be completed first because without them, no collection is being built and the collection cannot be searched. At the very basis of being useable the user must be able to create the collection and search it which is the foundation for all other functional requirements. 
+
+
 
 
