@@ -14,7 +14,7 @@ Click [here](./Scenario) to be directed to the full scenario.
 
 * **UC-1:** Add a book 
     * A user can add a purchased book to the collection, this will include title, author, and genre.
-    * **FR-1:** A user shall be able to enter a book into their collection using title and author.
+    * **[FR-1:](https://github.com/lopezls/CS690-FinalProject/issues/1)** A user shall be able to enter a book into their collection using title and author.
     * **FR-2:** A user shall be able to tag a book into their collection with the corresponding genre.
 
 * **UC-2:** View Collection
