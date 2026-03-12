@@ -51,7 +51,7 @@ Click [here](./Scenario) to be directed to the full scenario.
 
 * **Medium-Priority:** [FR-2](https://github.com/lopezls/CS690-FinalProject/issues/2), [FR-3](https://github.com/lopezls/CS690-FinalProject/issues/3), [FR-4](https://github.com/lopezls/CS690-FinalProject/issues/4), [FR-5](https://github.com/lopezls/CS690-FinalProject/issues/5), [FR-6](https://github.com/lopezls/CS690-FinalProject/issues/6) are expansions upon the high-priority functional requirements. They add an additional layer of cataloging which will allow the user to review their collection easily. This needs to done after books can be added and a search function is implemented. 
 
-* **Low-Priority:** [FR-8](https://github.com/lopezls/CS690-FinalProject/issues/8), [FR-9](https://github.com/lopezls/CS690-FinalProject/issues/9), & [FR-10](https://github.com/lopezls/CS690-FinalProject/issues/10) are lower priority because they allow editing and more fine tunning of the users collection when it comes to cataloging. These will allow editing existing book entries, deleting, and also ensuring that if a book is searched with no results the user is notified.
+* **Low-Priority:** [FR-8](https://github.com/lopezls/CS690-FinalProject/issues/8), [FR-9](https://github.com/lopezls/CS690-FinalProject/issues/9), & [FR-10](https://github.com/lopezls/CS690-FinalProject/issues/10) are lower priority because they allow editing and more fine tunning of the user's collection when it comes to cataloging. These will allow editing existing book entries, deleting, and also ensuring that if a book is searched with no results the user is notified.
 
 
 
