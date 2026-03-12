@@ -15,25 +15,25 @@ Click [here](./Scenario) to be directed to the full scenario.
 * **UC-1:** Add a book 
     * A user can add a purchased book to the collection, this will include title, author, and genre.
     * **[FR-1:](https://github.com/lopezls/CS690-FinalProject/issues/1)** A user shall be able to enter a book into their collection using title and author.
-    * **FR-2:** A user shall be able to tag a book into their collection with the corresponding genre.
+    * **[FR-2:](https://github.com/lopezls/CS690-FinalProject/issues/2)** A user shall be able to tag a book into their collection with the corresponding genre.
 
 * **UC-2:** View Collection
     * A user call view a complete list of books in the collection which can be sorted or filtered based off of: genre or alphabetical order.
-    * **FR-3:** A user shall be able to pull a list of books from their collection based off genre.
-    * **FR-4:** A user shall be able to pull a list of books from their collection in alphabetical order
+    * **[FR-3:](https://github.com/lopezls/CS690-FinalProject/issues/3)** A user shall be able to pull a list of books from their collection based off genre.
+    * **[FR-4:](https://github.com/lopezls/CS690-FinalProject/issues/4)** A user shall be able to pull a list of books from their collection in alphabetical order
 
 * **UC-3:** Tag Collection
     * A user will be able to tag individual books in their collection based off of: favorites, re-read, regrets, and TBR.
-    * **FR-5:** A user shall be able to tag books in their collection with the following tags: favorites, re-read, regrets, and TBR
-    * **FR-6:** A user shall be able to view books based on their tags
+    * **[FR-5:](https://github.com/lopezls/CS690-FinalProject/issues/5)** A user shall be able to tag books in their collection with the following tags: favorites, re-read, regrets, and TBR
+    * **[FR-6:](https://github.com/lopezls/CS690-FinalProject/issues/6)** A user shall be able to view books based on their tags
 * **UC-4:** Search Collection
     * A user will be able to search their collection based on titles or author.
-    * **FR-7:** A user shall be able to search their collection by using the title or author.
-    * **FR-8:** A user will be notified if the title or author are not found in their collection.
+    * **[FR-7:](https://github.com/lopezls/CS690-FinalProject/issues/7)** A user shall be able to search their collection by using the title or author.
+    * **[FR-8:](https://github.com/lopezls/CS690-FinalProject/issues/8)** A user will be notified if the title or author are not found in their collection.
 * **UC-5:** Edit Collection
     * A user will be able to edit the details, tags, or remove a book from their collection.
-    * **FR-9:** A user shall be able to edit the tags and details of book already in their collection.
-    * **FR-10:** A user will be able to delete a book completely from their collection.
+    * **[FR-9:](https://github.com/lopezls/CS690-FinalProject/issues/9)** A user shall be able to edit the tags and details of book already in their collection.
+    * **[FR-10:](https://github.com/lopezls/CS690-FinalProject/issues/10)** A user will be able to delete a book completely from their collection.
 
 ## 🍃 **Non-functional requirements (NFR)**
 * **Usability:** The software will be easy for a user to navigate and the user should be able to input a new book and assign the appropriate tags in less than 1 minute.
