@@ -47,5 +47,6 @@ Click [here](./Scenario) to be directed to the full scenario.
 * Click [here](./Prototype) to be directed to prototype diagram, done using Excalidraw.
 
 ## 📖 **Prioritization**
+* **High-Priority:**
 
 
