@@ -49,6 +49,8 @@ Click [here](./Scenario) to be directed to the full scenario.
 ## 📖 **Prioritization**
 * **High-Priority:** [FR-1:](https://github.com/lopezls/CS690-FinalProject/issues/1) & [FR-7:](https://github.com/lopezls/CS690-FinalProject/issues/7) are essential to be completed first because without them, no collection is being built and the collection cannot be searched. At the very basis of being useable the user must be able to create the collection and search it which is the foundation for all other functional requirements. 
 
+* **Medium-Priority:** [FR-2:](https://github.com/lopezls/CS690-FinalProject/issues/2), [FR-3:](https://github.com/lopezls/CS690-FinalProject/issues/3), [FR-4:](https://github.com/lopezls/CS690-FinalProject/issues/4), [FR-5:](https://github.com/lopezls/CS690-FinalProject/issues/5), [FR-6:](https://github.com/lopezls/CS690-FinalProject/issues/6) are expansions upon the high-priority functional requirements. They add an additional layer of cataloging which will allow the user to review their collection easily. This needs to done after books can be added and a search function is implemented. 
+
 
 
 
