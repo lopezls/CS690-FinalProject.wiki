@@ -36,7 +36,7 @@ Click [here](./Scenario) to be directed to the full scenario.
     * **[FR-10:](https://github.com/lopezls/CS690-FinalProject/issues/10)** A user will be able to delete a book completely from their collection.
 
 ## 🍃 **Non-functional requirements (NFR)**
-* **Usability:** The software will be easy for a user to navigate and the user should be able to input a new book and assign the appropriate tags in less than 1 minute.
+* **[NFR-1 | Usability:](https://github.com/lopezls/CS690-FinalProject/issues/11)** The software will be easy for a user to navigate and the user should be able to input a new book and assign the appropriate tags in less than 1 minute.
 
 ## 📖 **Constraints**
 * The UI will be console-based.
