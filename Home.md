@@ -41,6 +41,9 @@
 
 * You have to use dotnet latest version (10 currently)
 
+## 🍃 **Prototype**
+* Click [here](./Prototype) to be directed to prototype diagram, done using Excalidraw.
+
 
 
 
