@@ -5,6 +5,9 @@ Hojas is a .NET console based app that allows the user to keep track of their bo
 First you will need to run the application. In your terminal type `dotnet run`
    * Now you can get started by adding books to your collection. Without books in your collection "View Collection", "Search Collection", "Edit Collection" will serve no purpose.
 
+You should see the following menu options, which means you are ready to get started:
+`⭐Add New Book⭐,⭐View Collection⭐, ⭐Search Collection⭐,⭐Edit Collection⭐`
+
 # 📖 Add a Book
  
 1. From the main menu type in 1 into the terminal and press enter
