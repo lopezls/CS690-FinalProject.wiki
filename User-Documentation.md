@@ -17,7 +17,7 @@ You should see the following menu options, which means you are ready to get star
 
 # 🍃 View Collection
 1. From the main menu type in 2
-2. The console app will display a list of all the books you have added by default in alphabetical order.
+2. The console app will display a list of all the books you have added by default in alphabetical order. This will also display the genre and tag given to a book if they were assigned when the book was added.
 3. Press any key to return to the main menu
 
 
