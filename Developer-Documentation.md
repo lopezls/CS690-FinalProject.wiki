@@ -25,4 +25,4 @@ The books once added in the collection using menu option [1] are saved in the Js
  `books.Sort((a, b) => string.Compare(a.Title, b.Title));`
 <br>
 
-
+This allows that when a user views their collection it will also default to alphabetical order
