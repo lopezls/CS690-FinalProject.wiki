@@ -8,4 +8,12 @@
 3. In your terminal type in `donet run`
 4. If successful you should see a menu option with four options `⭐Add New Book⭐,⭐View Collection⭐, ⭐Search Collection⭐,⭐Edit Collection⭐`
 
+# 🍃 Alternative (CodeSpaces)
+1. Click [here](https://github.com/lopezls/CS690-FinalProject) and select the green code button 
+2. Create a codespace on main
+3. In your terminal type in `donet run`
+4. If successful you should see a menu option with four options `⭐Add New Book⭐,⭐View Collection⭐, ⭐Search Collection⭐,⭐Edit Collection⭐`
+
+
+
 
