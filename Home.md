@@ -38,7 +38,7 @@ Click [here](./Scenario) to be directed to the full scenario.
 * **BONUS/Optional:**
 * **UC-6:** Rate a book in collection
   * A user will be able to add a rating (1-5) to a book in their collection
-  * **[FR-12:](https://github.com/lopezls/CS690-FinalProject/issues/11)** A user shall be able to add a rating to a book already in their collection
+  * **[FR-12:](https://github.com/lopezls/CS690-FinalProject/issues/12)** A user shall be able to add a rating to a book already in their collection
 
 
 ## 🍃 **Non-functional requirements (NFR)**
