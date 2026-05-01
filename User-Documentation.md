@@ -1,7 +1,6 @@
 # 🍃 Overview 📖
 Hojas is a .NET console based app that allows the user to keep track of their books. Book title, author, genre are able to be saved and tags are able to be added. The user can view their collection of books and filter by author, genre, or tag(s).
-# 📖 Why **Hojas** ?
-Hojas translates to leaf 🍃  in Spanish, which is the same word used to refer to pages :)
+
 
 ## 🍃 How to get started
 First you will need to run the application. In your terminal type `dotnet run`
