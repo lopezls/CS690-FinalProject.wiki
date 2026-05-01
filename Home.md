@@ -59,6 +59,9 @@ Click [here](./Scenario) to be directed to the full scenario.
 
 * **Low-Priority:** [FR-8](https://github.com/lopezls/CS690-FinalProject/issues/8), [FR-9](https://github.com/lopezls/CS690-FinalProject/issues/9), [FR-10](https://github.com/lopezls/CS690-FinalProject/issues/10), and [FR-11](https://github.com/lopezls/CS690-FinalProject/issues/12) are lower priority because they allow editing and more fine tunning of the user's collection when it comes to cataloging. These will allow editing existing book entries, deleting, and also ensuring that if a book is searched with no results the user is notified.
 
+# 📖 Why **Hojas** ?
+Hojas translates to leaf 🍃  in Spanish, which is the same word used to refer to pages :)
+
 
 
 
