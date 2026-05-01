@@ -35,6 +35,12 @@ Click [here](./Scenario) to be directed to the full scenario.
     * **[FR-9:](https://github.com/lopezls/CS690-FinalProject/issues/9)** A user shall be able to edit the tags and details of book already in their collection.
     * **[FR-10:](https://github.com/lopezls/CS690-FinalProject/issues/10)** A user will be able to delete a book completely from their collection.
 
+* **BONUS/Optional:**
+* **UC-6:** Rate a book in collection
+  * A user will be able to add a rating (1-5) to a book in their collection
+  * **[FR-11:](https://github.com/lopezls/CS690-FinalProject/issues/11)** A user shall be able to add a rating to a book already in their collection
+
+
 ## 🍃 **Non-functional requirements (NFR)**
 * **[NFR-1 | Usability:](https://github.com/lopezls/CS690-FinalProject/issues/11)** The software will be easy for a user to navigate and the user should be able to input a new book and assign the appropriate tags in less than 1 minute.
 
