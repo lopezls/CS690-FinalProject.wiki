@@ -20,4 +20,25 @@ You should see the following menu options, which means you are ready to get star
 2. The console app will display a list of all the books you have added by default in alphabetical order. This will also display the genre and tag given to a book if they were assigned when the book was added.
 3. Press any key to return to the main menu
 
+# 📖 Search Collection
+1. From the main menu type in 3
+2. The console app will what you can search your collection by: title, author, genre, or tag. You can fill out as many or as little as you like to filter the collection by. Based on what you inputted it will return the books that match your filters. 
+3. Press any key to return to the main menu
+
+# 🍃 Edit Collection
+1. From the main menu type in 4
+2. The console app will ask you to enter the title of the book you wish to edit
+3. It will then show you the current title and ask if you would like to add a new title, if do not wish to change the title you can press enter.
+4. Repeat step 3 for the author, genre, and tag.
+5. You will then receive the message `✅ Book updated successfully!`
+6. Press any key to return to the main menu
+
+# 📖 Delete Book
+1. From the main menu type in 5
+2. The console app will ask you to enter the title of the book you wish to delete
+3. It will then show you the book that matches your search and also let you know the action cannot be undone.
+4. You will then select yes or no to confirm your choice
+5. If you select yes, you will then receive the message `👻 This book has been removed from your collection`. If no, the book will remain in your collection.
+6. Press any key to return to the main menu
+
 
