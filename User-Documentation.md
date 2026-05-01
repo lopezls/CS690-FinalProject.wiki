@@ -41,4 +41,10 @@ You should see the following menu options, which means you are ready to get star
 5. If you select yes, you will then receive the message `👻 This book has been removed from your collection`. If no, the book will remain in your collection.
 6. Press any key to return to the main menu
 
+# 🍃 Rate a Book 
+1. From the main menu type in 6
+2. The console app will ask you to enter the title of the book you wish to add a rating for
+3. It will then ask you to enter a whole number 1-5 for the rating
+5. If you did not select a number 1-5 you will see `❌ Sorry please pick a whole number from 1 to 5.` 
+6. Press any key to return to the main menu
 
